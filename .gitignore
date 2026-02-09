@@ -1,0 +1,9 @@
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# OS files
+Thumbs.db
+.DS_Store
